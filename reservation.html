@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cat Cafe — Reservation</title>
+  <link rel="stylesheet" href="reservation.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Cat Cafe</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="2and3/bootstrapgrid.html">Menu</a>
+      <a href="portfolio.html">Our Cats</a>
+      <a href="events.html">Events</a>
+      <a href="#" class="active">Book Now!</a>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <h2>Book Your Visit to Cat Cafe</h2>
+
+    <section class="reservation-grid">
+      <div class="schedule">
+        <h3>Schedule</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Open Hours</th>
+              <th>Available Slots</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Monday</td><td>10:00 - 18:00</td><td>10 Slots</td></tr>
+            <tr><td>Tuesday</td><td>10:00 - 18:00</td><td>8 Slots</td></tr>
+            <tr><td>Wednesday</td><td>Closed</td><td>—</td></tr>
+            <tr><td>Thursday</td><td>10:00 - 20:00</td><td>12 Slots</td></tr>
+            <tr><td>Friday</td><td>10:00 - 20:00</td><td>9 Slots</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="form-section">
+        <h3>Reserve Your Spot</h3>
+        <form>
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+
+          <label for="date">Choose Date</label>
+          <input type="date" id="date" required>
+
+          <label for="time">Choose Time</label>
+          <select id="time" required>
+            <option value="">Select a time slot</option>
+            <option>10:00 - 12:00</option>
+            <option>12:00 - 14:00</option>
+            <option>14:00 - 16:00</option>
+            <option>16:00 - 18:00</option>
+          </select>
+
+          <button type="submit">Reserve Now</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>2025 Cat Cafe</p>
+  </footer>
+</body>
+</html>
